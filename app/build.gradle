@@ -1,0 +1,5 @@
+plugins { id 'com.android.application' }
+android {
+  namespace 't.dich'; compileSdk 34
+  defaultConfig { applicationId 't.dich'; minSdk 29; targetSdk 34; versionCode 1; versionName '1.0' }
+}
